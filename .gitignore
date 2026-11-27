@@ -1,0 +1,9 @@
+# Virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Abaikan file khusus Flask agar tidak ikut ter-upload ke GitHub
+app.py
+templates/
